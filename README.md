@@ -1,4 +1,3 @@
-# ExamSafe - Blockchain Exam Credential Verification
 
 A fraud-proof blockchain-based system for exam result verification and credential issuance that ensures academic integrity and prevents tampering with educational records.
 
